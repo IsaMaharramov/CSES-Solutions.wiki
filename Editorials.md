@@ -22,6 +22,8 @@ Welcome to the CSES-Solutions wiki!
 
 [Tutorial-Blog](https://codeforces.com/blog/entry/82103) by [Divyam Singal](https://codeforces.com/profile/divyamsingal01)
 
+[Legendre's Three-square Theorem](https://en.wikipedia.org/wiki/Legendre%27s_three-square_theorem)
+
 [COPRIME3 - Editorial](https://discuss.codechef.com/t/coprime3-editorial/6051)
 
 [Möbius function](https://en.wikipedia.org/wiki/M%C3%B6bius_function)
