@@ -51,6 +51,36 @@ Welcome to the CSES-Solutions wiki!
 [Sprague-Grundy theorem. Nim](https://cp-algorithms.com/game_theory/sprague-grundy-nim.html)
 
 
+<h1>Geometry</h1>
+
+[Pick's theorem_cpalgo](https://cp-algorithms.com/geometry/picks-theorem.html)
+
+[Pick's theorem_wiki](https://en.wikipedia.org/wiki/Pick%27s_theorem)
+
+[Pick's theorem](http://www.geometer.org/mathcircles/pick.pdf) by Tom Davis
+
+[Convex Hull construction](https://cp-algorithms.com/geometry/convex-hull.html)
+
+[Manhattan Distance](https://cp-algorithms.com/geometry/manhattan-distance.html)
+
+[Taxicab geometry](https://en.wikipedia.org/wiki/Taxicab_geometry)
+
+[li_chao_tree_editorial](https://youkn0wwho.academy/topic-list/li_chao_tree)
+
+[A simpler way to understand Li-Chao tree](https://codeforces.com/blog/entry/95494) by [ngk_manh](https://codeforces.com/profile/ngk_manh)
+
+[Li Chao Tree Extended](https://codeforces.com/blog/entry/86731) by [Rama Aryasuta Pangestu](https://codeforces.com/profile/rama_pang)
+
+[Introduction to Li Chao Tree](https://www.geeksforgeeks.org/dsa/introduction-to-li-chao-tree/)
+
+[Convex hull trick and Li Chao tree](https://cp-algorithms.com/geometry/convex_hull_trick.html)
+
+[Point in polygon](https://en.wikipedia.org/wiki/Point_in_polygon)
+
+[Shoelace formula](https://en.wikipedia.org/wiki/Shoelace_formula)
+
+[Educational Geometry Problems](https://codeforces.com/blog/entry/117503) by [Hetan Nandre](https://codeforces.com/profile/hetanhnandre)
+
 <h1>Dynamic Programming</h1>
 
 [CSES DP section editorial](https://codeforces.com/blog/entry/70018) by [Johan Wind](https://codeforces.com/profile/icecuber)
