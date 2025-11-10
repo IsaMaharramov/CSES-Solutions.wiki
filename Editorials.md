@@ -12,7 +12,7 @@ Welcome to the CSES-Solutions wiki!
 
 [Jonathan-Uy/CSES-Solutions Github](https://github.com/Jonathan-Uy/CSES-Solutions)
 
-[New CSES Tasks Editorials](https://codeforces.com/blog/entry/142894)
+[New CSES Tasks Editorials](https://codeforces.com/blog/entry/142894) by [Sultan Alaiban](https://codeforces.com/profile/Sul_A.)
 
 <h1>Interactive Problems</h1>
 
