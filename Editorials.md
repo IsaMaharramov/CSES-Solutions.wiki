@@ -133,3 +133,20 @@ Welcome to the CSES-Solutions wiki!
 <h1>Tree</h1>
 
 [Beginner-friendly video lecture series](https://codeforces.com/topic/80390) by [Kartik Arora](https://codeforces.com/profile/kartik8800)
+
+[Editorial](https://codeforces.com/blog/entry/79048) by [Priyanshu](https://codeforces.com/profile/Jon.Snow)
+
+[Centroid Decomposition](https://usaco.guide/plat/centroid?lang=cpp) by Siyong Huang, Benjamin Qi
+
+[Centroid Decomposition on a tree(Beginner)](https://codeforces.com/blog/entry/73707)
+
+[A Simple Introduction to Centroid Decomposition](https://robert1003.github.io/2020/01/16/centroid-decomposition.html)
+
+[A Visual Introduction to Centroid Decomposition](https://medium.com/carpanese/an-illustrated-introduction-to-centroid-decomposition-8c1989d53308) by [Igor Carpanese](https://medium.com/@carpanese)
+
+[Hybrid Tutorial #-2: Centroid Decomposition](https://codeforces.com/blog/entry/81661) by [Colin Galen](https://codeforces.com/profile/galen_colin)
+
+[Episode 12 - Divide and Conquer on Trees](https://www.youtube.com/watch?v=3pk02p1-weU)
+
+[Centroid Decomposition, Auxillary Trees - Kishore Kumar | Inter-College Competitive Programming Camp](https://www.youtube.com/watch?v=9lNo4PjvezA)
+
