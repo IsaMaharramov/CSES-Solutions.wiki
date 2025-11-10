@@ -90,7 +90,9 @@ Welcome to the CSES-Solutions wiki!
 
 <h1>Sorting and Searching</h1>
 
-[Editorial](https://codeforces.com/blog/entry/83295) by [Loser_](https://codeforces.com/profile/Loser_)
+[C++ STL: Policy based data structures](https://codeforces.com/blog/entry/11080) by [Александр Кульков](https://codeforces.com/profile/adamant)
+
+[Editorial](https://codeforces.com/blog/entry/83295)
 
 <h1>Graph</h1>
 
@@ -102,9 +104,27 @@ Welcome to the CSES-Solutions wiki!
 
 [Editorial](https://codeforces.com/blog/entry/142894?#comment-1285996) by [Mohamed Farid](https://codeforces.com/profile/detective...dots)
 
+<h1>Bitwise Operations</h1>
+
+[Trie](https://en.wikipedia.org/wiki/Trie)
+
+[CSES Bitwise operation idea sharing](https://codeforces.com/topic/143655/en6) by [rubbish](https://codeforces.com/profile/rubbish)
+
 <h1>Range Queries</h1>
 
 [Editorial](https://codeforces.com/blog/entry/77128) by [Kartik Arora](https://codeforces.com/profile/kartik8800)
+
+[Persistent Segment Tree](https://drive.google.com/file/d/0BwGLW04WRv0ITEZjRWlMSFc2bk0/view?resourcekey=0-1Zvsu-oMrdNsCuCIU3xGNA) by Oliver-Matis Lill
+
+[Persistence Made Simple - Tutorial](https://discuss.codechef.com/t/persistence-made-simple-tutorial/14915)
+
+[Segment Tree Beats](https://usaco.guide/adv/segtree-beats?lang=cpp) by Benjamin Qi, Dustin Miao
+
+[A simple introduction to "Segment tree beats"](https://codeforces.com/blog/entry/57319) by [Ruyi Ji](https://codeforces.com/profile/jiry_2)
+
+[Fenwick tree](https://en.wikipedia.org/wiki/Fenwick_tree)
+
+[Fenwick Tree_cpalgo](https://cp-algorithms.com/data_structures/fenwick.html)
 
 <h1>String</h1>
 
