@@ -10,8 +10,6 @@ Welcome to the CSES-Solutions wiki!
 
 [Solving CSES Problemset [12 Hour Livestream] [150 coding problems]](https://www.youtube.com/watch?v=dZ_6MS14Mg4&t=27338s&ab_channel=WilliamLin)
 
-[Jonathan-Uy/CSES-Solutions Github](https://github.com/Jonathan-Uy/CSES-Solutions)
-
 [New CSES Tasks Editorials](https://codeforces.com/blog/entry/142894) by [Sultan Alaiban](https://codeforces.com/profile/Sul_A.)
 
 <h1>Interactive Problems</h1>
@@ -152,3 +150,6 @@ Welcome to the CSES-Solutions wiki!
 
 [Centroid Decomposition, Auxillary Trees - Kishore Kumar | Inter-College Competitive Programming Camp](https://www.youtube.com/watch?v=9lNo4PjvezA)
 
+<h1>Inspirational GitHub Repositories</h1>
+
+[Jonathan-Uy/CSES-Solutions Github](https://github.com/Jonathan-Uy/CSES-Solutions)
